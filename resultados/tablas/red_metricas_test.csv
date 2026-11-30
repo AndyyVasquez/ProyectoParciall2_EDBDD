@@ -1,0 +1,4 @@
+modelo,accuracy,f1_macro,f1_ponderado,log_loss,recall_Nominal,recall_Elevada,recall_Sobrecarga critica,precision_Nominal,precision_Elevada,precision_Sobrecarga critica
+Regresión Logística,0.8436,0.6862,0.836,0.3972,0.9421,0.6318,0.3555,0.8915,0.6736,0.7914
+XGBoost,0.8661,0.7366,0.8602,0.3188,0.9555,0.6643,0.4643,0.905,0.7302,0.7891
+Red Neuronal,0.8663,0.7395,0.8596,0.3241,0.9608,0.6422,0.4889,0.9003,0.7441,0.775

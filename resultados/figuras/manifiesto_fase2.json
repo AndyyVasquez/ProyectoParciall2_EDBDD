@@ -1,0 +1,47 @@
+[
+  {
+    "archivo": "fase2_fraude_distribuciones.png",
+    "titulo": "Fraude: balance de clases, distribución del monto y tasa de fraude por hora",
+    "descripcion": "Las barras naranjas marcan el horario de madrugada (01:00-05:59)."
+  },
+  {
+    "archivo": "fase2_fraude_categoricas.png",
+    "titulo": "Fraude: tasa de fraude por variables categóricas y PIN",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_fraude_correlacion.png",
+    "titulo": "Fraude: matriz de correlación de Spearman",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_churn_clases.png",
+    "titulo": "Abandono: distribución de clases y composición por canal",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_churn_boxplots.png",
+    "titulo": "Abandono: distribución de variables de navegación y logística por nivel de riesgo",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_churn_correlacion.png",
+    "titulo": "Abandono: matriz de correlación de Spearman",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_red_distribuciones.png",
+    "titulo": "Red eléctrica: consumo, definición de clases y perfil horario por zona",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fase2_red_temperatura_infraestructura.png",
+    "titulo": "Red eléctrica: sobrecarga crítica según temperatura, tipo de zona y año de instalación",
+    "descripcion": "En la gráfica derecha, las barras naranjas son subestaciones instaladas antes de 2005."
+  },
+  {
+    "archivo": "fase2_red_correlacion.png",
+    "titulo": "Red eléctrica: matriz de correlación de Spearman",
+    "descripcion": ""
+  }
+]

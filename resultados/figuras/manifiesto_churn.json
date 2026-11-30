@@ -1,0 +1,32 @@
+[
+  {
+    "archivo": "churn_convergencia.png",
+    "titulo": "Abandono: curvas de convergencia (LR, XGBoost y Red Neuronal)",
+    "descripcion": ""
+  },
+  {
+    "archivo": "churn_matrices_confusion.png",
+    "titulo": "Abandono: matrices de confusión de los tres modelos en prueba",
+    "descripcion": ""
+  },
+  {
+    "archivo": "churn_b1_discriminacion.png",
+    "titulo": "Abandono (B1): poder discriminante entre Riesgo Medio y Riesgo Alto",
+    "descripcion": ""
+  },
+  {
+    "archivo": "churn_b1_distribuciones.png",
+    "titulo": "Abandono (B1): distribución de las cuatro variables clave en Riesgo Medio vs Alto",
+    "descripcion": ""
+  },
+  {
+    "archivo": "churn_b2_pca.png",
+    "titulo": "Abandono (B2): varianza explicada por PCA y Macro F1 con 5 componentes",
+    "descripcion": ""
+  },
+  {
+    "archivo": "churn_b3_fn_canal.png",
+    "titulo": "Abandono (B3): tasa de falsos negativos en abandono alto por canal y modelo",
+    "descripcion": ""
+  }
+]

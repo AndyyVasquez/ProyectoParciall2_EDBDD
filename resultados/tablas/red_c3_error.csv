@@ -1,0 +1,7 @@
+modelo,grupo,n,tasa_error,recall_clase2,error_en_clase2_real
+Regresión Logística,Antes de 2005,27260,0.1522,0.3549,0.6451
+Regresión Logística,2005 o posterior,62740,0.1582,0.3557,0.6443
+XGBoost,Antes de 2005,27260,0.1296,0.4743,0.5257
+XGBoost,2005 o posterior,62740,0.1358,0.4604,0.5396
+Red Neuronal,Antes de 2005,27260,0.1317,0.4988,0.5012
+Red Neuronal,2005 o posterior,62740,0.1346,0.485,0.515

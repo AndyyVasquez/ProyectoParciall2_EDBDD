@@ -1,0 +1,16 @@
+variable_1,variable_2,interaccion_media_abs
+log_monto,ratio_monto_cliente,0.03087
+madrugada,score_buro,0.02561
+log_monto,score_buro,0.02419
+log_monto,madrugada,0.02102
+log_monto,intentos_pin,0.02
+log_monto,riesgo_historico,0.01816
+madrugada,riesgo_historico,0.0177
+intentos_pin,score_buro,0.01552
+score_buro,riesgo_historico,0.01458
+intentos_pin,riesgo_historico,0.01224
+log_monto,hora,0.01009
+score_buro,ratio_monto_cliente,0.00926
+madrugada,ratio_monto_cliente,0.00897
+hora,score_buro,0.00749
+intentos_pin,madrugada,0.00726

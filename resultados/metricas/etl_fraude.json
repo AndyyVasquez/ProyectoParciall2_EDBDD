@@ -1,0 +1,91 @@
+{
+  "clientes": {
+    "tabla": "clientes",
+    "filas_originales": 502500,
+    "duplicados_eliminados": 2500,
+    "filas_finales": 500000,
+    "nulos_originales": {
+      "ingreso_anual": 29611,
+      "score_buro": 29908,
+      "segmento": 30104
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "ingreso_anual": 5108,
+      "score_buro": 7475
+    },
+    "categorias_corregidas": {
+      "segmento": 23447
+    }
+  },
+  "comercios": {
+    "tabla": "comercios",
+    "filas_originales": 50250,
+    "duplicados_eliminados": 250,
+    "filas_finales": 50000,
+    "nulos_originales": {
+      "categoria_mcc": 3027,
+      "pais": 2979,
+      "riesgo_historico": 2915
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "riesgo_historico": 766
+    },
+    "categorias_corregidas": {
+      "categoria_mcc": 2422,
+      "pais": 2268
+    }
+  },
+  "transacciones": {
+    "tabla": "transacciones",
+    "filas_originales": 4284000,
+    "duplicados_eliminados": 84000,
+    "filas_finales": 4200000,
+    "nulos_originales": {
+      "monto": 253865,
+      "moneda": 256676,
+      "dispositivo": 256490
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "monto": 62437
+    },
+    "categorias_corregidas": {
+      "moneda": 196901,
+      "dispositivo": 197521
+    }
+  },
+  "integrado": {
+    "filas": 4200000,
+    "columnas": [
+      "tx_id",
+      "client_id",
+      "merchant_id",
+      "monto",
+      "moneda",
+      "dispositivo",
+      "intentos_pin",
+      "is_fraud",
+      "hora",
+      "dia_semana",
+      "mes",
+      "madrugada",
+      "fin_semana",
+      "log_monto",
+      "n_tx_cliente",
+      "monto_medio_cliente",
+      "ratio_monto_cliente",
+      "min_desde_tx_previa",
+      "n_tx_comercio",
+      "edad",
+      "ingreso_anual",
+      "score_buro",
+      "antiguedad_meses",
+      "segmento",
+      "categoria_mcc",
+      "pais",
+      "riesgo_historico",
+      "mcc_alto_riesgo",
+      "log_ingreso"
+    ],
+    "tasa_fraude": 0.06121666666666667
+  }
+}

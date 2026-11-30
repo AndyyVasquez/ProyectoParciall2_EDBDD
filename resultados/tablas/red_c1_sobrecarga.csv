@@ -1,0 +1,25 @@
+escenario,modelo,n,n_clase2_real,recall_clase2,precision_clase2
+Global (todo el conjunto de prueba),Regresión Logística,90000,4473,0.3555,0.7914
+Global (todo el conjunto de prueba),XGBoost,90000,4473,0.4643,0.7891
+Global (todo el conjunto de prueba),Red Neuronal,90000,4473,0.4889,0.775
+Global (todo el conjunto de prueba),Red Neuronal (umbral clase 2 = 0.35),90000,4473,0.573,0.6623
+"Zonas industriales, T > 30 °C",Regresión Logística,4839,880,0.3966,0.8173
+"Zonas industriales, T > 30 °C",XGBoost,4839,880,0.5102,0.7933
+"Zonas industriales, T > 30 °C",Red Neuronal,4839,880,0.5398,0.78
+"Zonas industriales, T > 30 °C",Red Neuronal (umbral clase 2 = 0.35),4839,880,0.6443,0.6758
+"Norte_Industrial, T > 30 °C",Regresión Logística,2663,477,0.4109,0.8412
+"Norte_Industrial, T > 30 °C",XGBoost,2663,477,0.5136,0.7955
+"Norte_Industrial, T > 30 °C",Red Neuronal,2663,477,0.5556,0.784
+"Norte_Industrial, T > 30 °C",Red Neuronal (umbral clase 2 = 0.35),2663,477,0.6646,0.6952
+"Bajio_Manufactura, T > 30 °C",Regresión Logística,2176,403,0.3797,0.7887
+"Bajio_Manufactura, T > 30 °C",XGBoost,2176,403,0.5062,0.7907
+"Bajio_Manufactura, T > 30 °C",Red Neuronal,2176,403,0.5211,0.7749
+"Bajio_Manufactura, T > 30 °C",Red Neuronal (umbral clase 2 = 0.35),2176,403,0.6203,0.6527
+"Zonas industriales, T <= 30 °C",Regresión Logística,29430,2475,0.4133,0.79
+"Zonas industriales, T <= 30 °C",XGBoost,29430,2475,0.5204,0.8131
+"Zonas industriales, T <= 30 °C",Red Neuronal,29430,2475,0.5487,0.7955
+"Zonas industriales, T <= 30 °C",Red Neuronal (umbral clase 2 = 0.35),29430,2475,0.6251,0.6916
+"Zonas no industriales, T > 30 °C",Regresión Logística,7908,364,0.1648,0.7895
+"Zonas no industriales, T > 30 °C",XGBoost,7908,364,0.2473,0.6767
+"Zonas no industriales, T > 30 °C",Red Neuronal,7908,364,0.2637,0.6316
+"Zonas no industriales, T > 30 °C",Red Neuronal (umbral clase 2 = 0.35),7908,364,0.3709,0.5075

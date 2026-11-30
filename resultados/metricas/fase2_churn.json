@@ -1,0 +1,274 @@
+{
+  "descriptiva": [
+    {
+      "variable": "edad",
+      "count": 740671.0,
+      "mean": 45.982,
+      "std": 16.441,
+      "min": 18.0,
+      "25%": 32.0,
+      "50%": 46.0,
+      "75%": 60.0,
+      "max": 74.0,
+      "nulos_%": 7.416,
+      "asimetria": 0.002
+    },
+    {
+      "variable": "n_sesiones",
+      "count": 800000.0,
+      "mean": 3.75,
+      "std": 1.937,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 16.0,
+      "nulos_%": 0.0,
+      "asimetria": 0.515
+    },
+    {
+      "variable": "duracion_promedio_sesion",
+      "count": 775105.0,
+      "mean": 244.108,
+      "std": 103.408,
+      "min": 5.0,
+      "25%": 172.667,
+      "50%": 233.5,
+      "75%": 302.0,
+      "max": 1501.0,
+      "nulos_%": 3.112,
+      "asimetria": 0.961
+    },
+    {
+      "variable": "paginas_promedio",
+      "count": 775043.0,
+      "mean": 6.096,
+      "std": 2.145,
+      "min": 1.0,
+      "25%": 4.5,
+      "50%": 6.0,
+      "75%": 7.5,
+      "max": 20.0,
+      "nulos_%": 3.12,
+      "asimetria": 0.214
+    },
+    {
+      "variable": "tasa_rebote",
+      "count": 781107.0,
+      "mean": 0.293,
+      "std": 0.288,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.25,
+      "75%": 0.5,
+      "max": 1.0,
+      "nulos_%": 2.362,
+      "asimetria": 0.792
+    },
+    {
+      "variable": "n_ordenes",
+      "count": 800000.0,
+      "mean": 1.875,
+      "std": 1.369,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 12.0,
+      "nulos_%": 0.0,
+      "asimetria": 0.727
+    },
+    {
+      "variable": "gasto_total",
+      "count": 800000.0,
+      "mean": 1342.68,
+      "std": 1378.904,
+      "min": 0.0,
+      "25%": 332.01,
+      "50%": 981.24,
+      "75%": 1941.495,
+      "max": 32752.48,
+      "nulos_%": 0.0,
+      "asimetria": 1.882
+    },
+    {
+      "variable": "ticket_promedio",
+      "count": 659500.0,
+      "mean": 773.353,
+      "std": 548.391,
+      "min": 18.21,
+      "25%": 428.266,
+      "50%": 645.202,
+      "75%": 956.21,
+      "max": 21039.49,
+      "nulos_%": 17.562,
+      "asimetria": 3.203
+    },
+    {
+      "variable": "dias_envio",
+      "count": 677609.0,
+      "mean": 3.532,
+      "std": 1.925,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.75,
+      "max": 19.0,
+      "nulos_%": 15.299,
+      "asimetria": 0.946
+    },
+    {
+      "variable": "dias_envio_max",
+      "count": 677609.0,
+      "mean": 4.423,
+      "std": 2.413,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 4.0,
+      "75%": 6.0,
+      "max": 20.0,
+      "nulos_%": 15.299,
+      "asimetria": 0.753
+    },
+    {
+      "variable": "tasa_devoluciones",
+      "count": 677609.0,
+      "mean": 0.103,
+      "std": 0.24,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "nulos_%": 15.299,
+      "asimetria": 2.529
+    },
+    {
+      "variable": "calificacion_promedio",
+      "count": 659216.0,
+      "mean": 4.034,
+      "std": 0.793,
+      "min": 1.0,
+      "25%": 3.5,
+      "50%": 4.0,
+      "75%": 4.667,
+      "max": 5.0,
+      "nulos_%": 17.598,
+      "asimetria": -0.599
+    },
+    {
+      "variable": "suscripcion_prime",
+      "count": 800000.0,
+      "mean": 0.321,
+      "std": 0.467,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "nulos_%": 0.0,
+      "asimetria": 0.767
+    }
+  ],
+  "n": 800000,
+  "distribucion": {
+    "0": 385606,
+    "1": 263492,
+    "2": 150902
+  },
+  "medias_por_clase": [
+    {
+      "variable": "edad",
+      "Riesgo Bajo (0)": 48.289,
+      "Riesgo Medio (1)": 44.961,
+      "Riesgo Alto (2)": 41.874
+    },
+    {
+      "variable": "n_sesiones",
+      "Riesgo Bajo (0)": 3.75,
+      "Riesgo Medio (1)": 3.749,
+      "Riesgo Alto (2)": 3.752
+    },
+    {
+      "variable": "duracion_promedio_sesion",
+      "Riesgo Bajo (0)": 284.244,
+      "Riesgo Medio (1)": 227.384,
+      "Riesgo Alto (2)": 170.729
+    },
+    {
+      "variable": "paginas_promedio",
+      "Riesgo Bajo (0)": 7.501,
+      "Riesgo Medio (1)": 5.507,
+      "Riesgo Alto (2)": 3.531
+    },
+    {
+      "variable": "tasa_rebote",
+      "Riesgo Bajo (0)": 0.18,
+      "Riesgo Medio (1)": 0.34,
+      "Riesgo Alto (2)": 0.501
+    },
+    {
+      "variable": "n_ordenes",
+      "Riesgo Bajo (0)": 1.877,
+      "Riesgo Medio (1)": 1.872,
+      "Riesgo Alto (2)": 1.876
+    },
+    {
+      "variable": "gasto_total",
+      "Riesgo Bajo (0)": 1530.052,
+      "Riesgo Medio (1)": 1249.961,
+      "Riesgo Alto (2)": 1025.775
+    },
+    {
+      "variable": "ticket_promedio",
+      "Riesgo Bajo (0)": 881.051,
+      "Riesgo Medio (1)": 720.495,
+      "Riesgo Alto (2)": 590.763
+    },
+    {
+      "variable": "dias_envio",
+      "Riesgo Bajo (0)": 2.312,
+      "Riesgo Medio (1)": 4.019,
+      "Riesgo Alto (2)": 5.798
+    },
+    {
+      "variable": "dias_envio_max",
+      "Riesgo Bajo (0)": 2.996,
+      "Riesgo Medio (1)": 5.024,
+      "Riesgo Alto (2)": 7.017
+    },
+    {
+      "variable": "tasa_devoluciones",
+      "Riesgo Bajo (0)": 0.04,
+      "Riesgo Medio (1)": 0.13,
+      "Riesgo Alto (2)": 0.22
+    },
+    {
+      "variable": "calificacion_promedio",
+      "Riesgo Bajo (0)": 4.569,
+      "Riesgo Medio (1)": 3.841,
+      "Riesgo Alto (2)": 3.004
+    },
+    {
+      "variable": "suscripcion_prime",
+      "Riesgo Bajo (0)": 0.496,
+      "Riesgo Medio (1)": 0.202,
+      "Riesgo Alto (2)": 0.08
+    }
+  ],
+  "corr_con_objetivo": {
+    "edad": -0.1494,
+    "n_sesiones": 0.0001,
+    "duracion_promedio_sesion": -0.4525,
+    "paginas_promedio": -0.7276,
+    "tasa_rebote": 0.4294,
+    "n_ordenes": -0.0004,
+    "gasto_total": -0.1172,
+    "ticket_promedio": -0.2458,
+    "dias_envio": 0.6942,
+    "dias_envio_max": 0.6305,
+    "tasa_devoluciones": 0.3084,
+    "calificacion_promedio": -0.736,
+    "suscripcion_prime": -0.3716
+  }
+}

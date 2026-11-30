@@ -1,0 +1,7 @@
+canal_adquisicion,tasa_rebote,duracion_promedio_sesion,paginas_promedio,n_sesiones,dias_envio,dias_envio_max,tasa_devoluciones,calificacion_promedio,suscripcion_prime,n_ordenes
+Desconocido,0.487,172.608,3.491,3.76,5.749,6.923,0.207,3.007,0.093,1.877
+Email,0.496,171.968,3.497,3.753,5.763,6.956,0.224,3.004,0.06,1.925
+Organico,0.509,172.655,3.55,3.707,5.776,6.959,0.224,3.058,0.064,1.814
+Paid_Search,0.487,175.877,3.522,3.724,5.792,7.018,0.217,3.007,0.069,1.866
+Referido,0.508,172.063,3.529,3.761,5.746,6.978,0.217,2.983,0.09,1.882
+Social_Ads,0.505,171.211,3.537,3.804,5.743,6.987,0.222,3.018,0.098,1.902

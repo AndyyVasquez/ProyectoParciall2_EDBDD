@@ -1,0 +1,678 @@
+{
+  "tamanos": {
+    "train": 280000,
+    "val": 60000,
+    "test": 60000
+  },
+  "metricas_test": {
+    "Regresión Logística": {
+      "accuracy": 0.85965,
+      "f1_macro": 0.8504017159483158,
+      "f1_ponderado": 0.8593144596756656,
+      "log_loss": 0.34879541397094727,
+      "por_clase": {
+        "Riesgo Bajo": {
+          "precision": 0.9026668931544081,
+          "recall": 0.9187095881885136,
+          "f1-score": 0.9106175885941463,
+          "support": 28921.0
+        },
+        "Riesgo Medio": {
+          "precision": 0.7914392122850875,
+          "recall": 0.7849913976318187,
+          "f1-score": 0.7882021187409496,
+          "support": 19762.0
+        },
+        "Riesgo Alto": {
+          "precision": 0.8661072601240423,
+          "recall": 0.8390916320579659,
+          "f1-score": 0.8523854405098514,
+          "support": 11317.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          26570,
+          2315,
+          36
+        ],
+        [
+          2817,
+          15513,
+          1432
+        ],
+        [
+          48,
+          1773,
+          9496
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.8754333333333333,
+      "f1_macro": 0.8674759847730842,
+      "f1_ponderado": 0.8753128964039142,
+      "log_loss": 0.29825830459594727,
+      "por_clase": {
+        "Riesgo Bajo": {
+          "precision": 0.9157030448169688,
+          "recall": 0.9254866705853878,
+          "f1-score": 0.9205688638200547,
+          "support": 28921.0
+        },
+        "Riesgo Medio": {
+          "precision": 0.8119882745375518,
+          "recall": 0.812974395304119,
+          "f1-score": 0.812481035703449,
+          "support": 19762.0
+        },
+        "Riesgo Alto": {
+          "precision": 0.8825564457392571,
+          "recall": 0.8565874348325528,
+          "f1-score": 0.869378054795749,
+          "support": 11317.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          26766,
+          2135,
+          20
+        ],
+        [
+          2426,
+          16066,
+          1270
+        ],
+        [
+          38,
+          1585,
+          9694
+        ]
+      ]
+    },
+    "Red Neuronal": {
+      "accuracy": 0.87415,
+      "f1_macro": 0.8662314213286372,
+      "f1_ponderado": 0.8742500989439482,
+      "log_loss": 0.3002815842628479,
+      "por_clase": {
+        "Riesgo Bajo": {
+          "precision": 0.9181858910293965,
+          "recall": 0.9212337056118391,
+          "f1-score": 0.9197072732921399,
+          "support": 28921.0
+        },
+        "Riesgo Medio": {
+          "precision": 0.8055209527131396,
+          "recall": 0.8180346118813885,
+          "f1-score": 0.8117295573799302,
+          "support": 19762.0
+        },
+        "Riesgo Alto": {
+          "precision": 0.8832691955286788,
+          "recall": 0.8518158522576654,
+          "f1-score": 0.8672574333138411,
+          "support": 11317.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          26643,
+          2261,
+          17
+        ],
+        [
+          2339,
+          16166,
+          1257
+        ],
+        [
+          35,
+          1642,
+          9640
+        ]
+      ]
+    }
+  },
+  "convergencia": {
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 28,
+      "convergio": true
+    },
+    "xgb": {
+      "n_estimators_techo": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 667,
+      "arboles_construidos": 717
+    },
+    "red": {
+      "capas_ocultas": [
+        128,
+        64,
+        32
+      ],
+      "epocas_entrenadas": 50,
+      "epoca_optima": 11,
+      "val_loss_optima": 0.29971376061439514,
+      "min_epocas": 50,
+      "paciencia": 15
+    }
+  },
+  "b1_univariado": [
+    {
+      "variable": "paginas_promedio",
+      "grupo": "Navegación",
+      "media_riesgo_medio": 5.49800891453128,
+      "media_riesgo_alto": 3.5260863583908852,
+      "d_cohen": -1.5367005260118742,
+      "auc_univariada": 0.8666088702623158,
+      "direccion": "menor en Alto"
+    },
+    {
+      "variable": "calificacion_promedio",
+      "grupo": "Logística",
+      "media_riesgo_medio": 3.833046164135237,
+      "media_riesgo_alto": 3.014316362715299,
+      "d_cohen": -1.3935966728660307,
+      "auc_univariada": 0.8088430103868267,
+      "direccion": "menor en Alto"
+    },
+    {
+      "variable": "dias_envio",
+      "grupo": "Logística",
+      "media_riesgo_medio": 4.02258970783096,
+      "media_riesgo_alto": 5.759830048072187,
+      "d_cohen": 1.0249238080067216,
+      "auc_univariada": 0.7508365252969648,
+      "direccion": "mayor en Alto"
+    },
+    {
+      "variable": "dias_envio_max",
+      "grupo": "Logística",
+      "media_riesgo_medio": 5.044289743743623,
+      "media_riesgo_alto": 6.976520479933802,
+      "d_cohen": 0.8686478225371597,
+      "auc_univariada": 0.7072868044280262,
+      "direccion": "mayor en Alto"
+    },
+    {
+      "variable": "duracion_promedio_sesion",
+      "grupo": "Navegación",
+      "media_riesgo_medio": 227.82844086673708,
+      "media_riesgo_alto": 172.4965122486108,
+      "d_cohen": -0.6512688203680251,
+      "auc_univariada": 0.6918961313394527,
+      "direccion": "menor en Alto"
+    },
+    {
+      "variable": "tasa_rebote",
+      "grupo": "Navegación",
+      "media_riesgo_medio": 0.3418752455682358,
+      "media_riesgo_alto": 0.5008520018725027,
+      "d_cohen": 0.5467649936867189,
+      "auc_univariada": 0.6552035136655849,
+      "direccion": "mayor en Alto"
+    },
+    {
+      "variable": "tasa_devoluciones",
+      "grupo": "Logística",
+      "media_riesgo_medio": 0.12861627177026563,
+      "media_riesgo_alto": 0.22020595681383848,
+      "d_cohen": 0.3148266766334547,
+      "auc_univariada": 0.566284135547199,
+      "direccion": "mayor en Alto"
+    },
+    {
+      "variable": "n_sesiones",
+      "grupo": "Navegación",
+      "media_riesgo_medio": 3.7419289545592553,
+      "media_riesgo_alto": 3.757974728284881,
+      "d_cohen": 0.008253241518608513,
+      "auc_univariada": 0.503098891923906,
+      "direccion": "mayor en Alto"
+    }
+  ],
+  "b1_bloques": {
+    "Solo navegación (tasa_rebote, duracion_promedio_sesion)": {
+      "auc": 0.7384028036488324,
+      "coeficientes_estandarizados": {
+        "tasa_rebote": 0.5561986299103875,
+        "duracion_promedio_sesion": -0.7772670240338523
+      }
+    },
+    "Solo logística (dias_envio, tasa_devoluciones)": {
+      "auc": 0.7584342569391881,
+      "coeficientes_estandarizados": {
+        "dias_envio": 1.074327663034108,
+        "tasa_devoluciones": 0.2643141548643216
+      }
+    },
+    "Las 4 variables combinadas": {
+      "auc": 0.8234327254601921,
+      "coeficientes_estandarizados": {
+        "tasa_rebote": 0.5521496982990052,
+        "duracion_promedio_sesion": -0.7627700412630072,
+        "dias_envio": 1.0679424728285734,
+        "tasa_devoluciones": 0.2635770438347339
+      }
+    },
+    "Navegación + logística completas (8 variables)": {
+      "auc": 0.950714659793059,
+      "coeficientes_estandarizados": {
+        "tasa_rebote": 0.5303701241784153,
+        "duracion_promedio_sesion": -0.7124532652584912,
+        "paginas_promedio": -1.9100028325585272,
+        "n_sesiones": 0.08702963614532533,
+        "dias_envio": 0.8579317324543991,
+        "dias_envio_max": 0.1845429469911197,
+        "tasa_devoluciones": 0.22509916558969548,
+        "calificacion_promedio": -1.4671960839523683
+      }
+    }
+  },
+  "b1_importancia_xgb": {
+    "paginas_promedio": 0.3942827130686962,
+    "calificacion_promedio": 0.26766776488467664,
+    "dias_envio": 0.11398422764568344,
+    "tasa_rebote": 0.06874996276224624,
+    "duracion_promedio_sesion": 0.0460584684125186,
+    "dias_envio_max": 0.038288088164026124,
+    "n_sesiones": 0.03660410580480434,
+    "tasa_devoluciones": 0.034364669257348414
+  },
+  "b1_auc_xgb_1vs2": 0.9639828342716159,
+  "b2_varianza_5cp": 0.6018737554550171,
+  "b2_varianza_por_cp": [
+    0.20748379826545715,
+    0.17996224761009216,
+    0.08827484399080276,
+    0.06370498985052109,
+    0.0624479204416275
+  ],
+  "b2_f1": {
+    "Regresión Logística": {
+      "completo": 0.8504017159483158,
+      "pca5": 0.8132404908805762,
+      "degradacion_absoluta": 0.03716122506773967,
+      "degradacion_relativa_%": 4.369843612827118
+    },
+    "XGBoost": {
+      "completo": 0.8674759847730842,
+      "pca5": 0.8298475591471238,
+      "degradacion_absoluta": 0.03762842562596036,
+      "degradacion_relativa_%": 4.337690758759538
+    }
+  },
+  "b2_xgb_pca_info": {
+    "n_estimators_techo": 1000,
+    "learning_rate": 0.05,
+    "mejor_iteracion": 790,
+    "arboles_construidos": 840
+  },
+  "b2_cargas": [
+    {
+      "index": "edad",
+      "PC1": -0.07999999821186066,
+      "PC2": 0.052000001072883606,
+      "PC3": 0.0020000000949949026,
+      "PC4": -0.02800000086426735,
+      "PC5": 0.9319999814033508
+    },
+    {
+      "index": "suscripcion_prime",
+      "PC1": -0.19300000369548798,
+      "PC2": 0.13099999725818634,
+      "PC3": 0.003000000026077032,
+      "PC4": -0.18299999833106995,
+      "PC5": -0.3569999933242798
+    },
+    {
+      "index": "tasa_rebote",
+      "PC1": 0.22300000488758087,
+      "PC2": -0.15000000596046448,
+      "PC3": 0.02800000086426735,
+      "PC4": 0.14100000262260437,
+      "PC5": -0.02800000086426735
+    },
+    {
+      "index": "duracion_promedio_sesion",
+      "PC1": -0.2199999988079071,
+      "PC2": 0.15000000596046448,
+      "PC3": 0.019999999552965164,
+      "PC4": -0.2240000069141388,
+      "PC5": 0.0020000000949949026
+    },
+    {
+      "index": "paginas_promedio",
+      "PC1": -0.32899999618530273,
+      "PC2": 0.21400000154972076,
+      "PC3": 0.004999999888241291,
+      "PC4": -0.12600000202655792,
+      "PC5": 0.010999999940395355
+    },
+    {
+      "index": "n_sesiones",
+      "PC1": -0.04100000113248825,
+      "PC2": -0.09200000017881393,
+      "PC3": 0.7379999756813049,
+      "PC4": 0.006000000052154064,
+      "PC5": 0.006000000052154064
+    },
+    {
+      "index": "dias_envio",
+      "PC1": 0.4309999942779541,
+      "PC2": -0.17900000512599945,
+      "PC3": 0.02199999988079071,
+      "PC4": -0.14100000262260437,
+      "PC5": 0.012000000104308128
+    },
+    {
+      "index": "dias_envio_max",
+      "PC1": 0.4440000057220459,
+      "PC2": -0.11800000071525574,
+      "PC3": -0.004999999888241291,
+      "PC4": -0.2460000067949295,
+      "PC5": 0.014000000432133675
+    },
+    {
+      "index": "tasa_devoluciones",
+      "PC1": 0.20800000429153442,
+      "PC2": 0.0,
+      "PC3": 0.08100000023841858,
+      "PC4": 0.3050000071525574,
+      "PC5": 0.008999999612569809
+    },
+    {
+      "index": "calificacion_promedio",
+      "PC1": -0.34299999475479126,
+      "PC2": 0.23199999332427979,
+      "PC3": 0.004999999888241291,
+      "PC4": -0.04899999871850014,
+      "PC5": 0.007000000216066837
+    },
+    {
+      "index": "n_ordenes",
+      "PC1": 0.24799999594688416,
+      "PC2": 0.4309999942779541,
+      "PC3": 0.0430000014603138,
+      "PC4": -0.17900000512599945,
+      "PC5": 0.006000000052154064
+    },
+    {
+      "index": "log_gasto_total",
+      "PC1": 0.21899999678134918,
+      "PC2": 0.4860000014305115,
+      "PC3": 0.16899999976158142,
+      "PC4": 0.18000000715255737,
+      "PC5": -0.004999999888241291
+    },
+    {
+      "index": "ticket_promedio",
+      "PC1": -0.07000000029802322,
+      "PC2": 0.18299999833106995,
+      "PC3": 0.11699999868869781,
+      "PC4": 0.5450000166893005,
+      "PC5": -0.04899999871850014
+    },
+    {
+      "index": "sin_compras",
+      "PC1": -0.22200000286102295,
+      "PC2": -0.4350000023841858,
+      "PC3": -0.17000000178813934,
+      "PC4": -0.15399999916553497,
+      "PC5": -0.004000000189989805
+    },
+    {
+      "index": "sin_sesiones",
+      "PC1": 0.004999999888241291,
+      "PC2": 0.007000000216066837,
+      "PC3": -0.5139999985694885,
+      "PC4": 0.4699999988079071,
+      "PC5": -0.003000000026077032
+    },
+    {
+      "index": "ordenes_por_sesion",
+      "PC1": 0.20200000703334808,
+      "PC2": 0.3700000047683716,
+      "PC3": -0.3319999873638153,
+      "PC4": -0.31200000643730164,
+      "PC5": 0.0020000000949949026
+    }
+  ],
+  "b3_fn": [
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Social_Ads",
+      "n_alto_real": 3386,
+      "tasa_falsos_negativos": 0.11783815711754282,
+      "fn_predicho_medio": 0.11665682220909628,
+      "fn_predicho_bajo": 0.0011813349084465446
+    },
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Paid_Search",
+      "n_alto_real": 1715,
+      "tasa_falsos_negativos": 0.19183673469387755,
+      "fn_predicho_medio": 0.1836734693877551,
+      "fn_predicho_bajo": 0.00816326530612245
+    },
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Organico",
+      "n_alto_real": 1851,
+      "tasa_falsos_negativos": 0.19016747703943815,
+      "fn_predicho_medio": 0.1847649918962723,
+      "fn_predicho_bajo": 0.005402485143165856
+    },
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Email",
+      "n_alto_real": 1881,
+      "tasa_falsos_negativos": 0.16002126528442318,
+      "fn_predicho_medio": 0.15523657628920787,
+      "fn_predicho_bajo": 0.004784688995215311
+    },
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Referido",
+      "n_alto_real": 1809,
+      "tasa_falsos_negativos": 0.17689331122166943,
+      "fn_predicho_medio": 0.17412935323383086,
+      "fn_predicho_bajo": 0.002763957987838585
+    },
+    {
+      "modelo": "Regresión Logística",
+      "canal": "Desconocido",
+      "n_alto_real": 675,
+      "tasa_falsos_negativos": 0.17777777777777778,
+      "fn_predicho_medio": 0.1688888888888889,
+      "fn_predicho_bajo": 0.008888888888888889
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Social_Ads",
+      "n_alto_real": 3386,
+      "tasa_falsos_negativos": 0.10484347312463083,
+      "fn_predicho_medio": 0.1036621382161843,
+      "fn_predicho_bajo": 0.0011813349084465446
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Paid_Search",
+      "n_alto_real": 1715,
+      "tasa_falsos_negativos": 0.16793002915451896,
+      "fn_predicho_medio": 0.1620991253644315,
+      "fn_predicho_bajo": 0.0058309037900874635
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Organico",
+      "n_alto_real": 1851,
+      "tasa_falsos_negativos": 0.17125877903835765,
+      "fn_predicho_medio": 0.16693679092382496,
+      "fn_predicho_bajo": 0.004321988114532685
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Email",
+      "n_alto_real": 1881,
+      "tasa_falsos_negativos": 0.14566719829877725,
+      "fn_predicho_medio": 0.1414141414141414,
+      "fn_predicho_bajo": 0.004253056884635832
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Referido",
+      "n_alto_real": 1809,
+      "tasa_falsos_negativos": 0.15257048092868988,
+      "fn_predicho_medio": 0.15035931453841903,
+      "fn_predicho_bajo": 0.002211166390270868
+    },
+    {
+      "modelo": "XGBoost",
+      "canal": "Desconocido",
+      "n_alto_real": 675,
+      "tasa_falsos_negativos": 0.1674074074074074,
+      "fn_predicho_medio": 0.16148148148148148,
+      "fn_predicho_bajo": 0.005925925925925926
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Social_Ads",
+      "n_alto_real": 3386,
+      "tasa_falsos_negativos": 0.10691080921441229,
+      "fn_predicho_medio": 0.10572947430596574,
+      "fn_predicho_bajo": 0.0011813349084465446
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Paid_Search",
+      "n_alto_real": 1715,
+      "tasa_falsos_negativos": 0.17784256559766765,
+      "fn_predicho_medio": 0.17259475218658893,
+      "fn_predicho_bajo": 0.0052478134110787176
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Organico",
+      "n_alto_real": 1851,
+      "tasa_falsos_negativos": 0.17341977309562398,
+      "fn_predicho_medio": 0.17071853052404107,
+      "fn_predicho_bajo": 0.002701242571582928
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Email",
+      "n_alto_real": 1881,
+      "tasa_falsos_negativos": 0.14992025518341306,
+      "fn_predicho_medio": 0.14513556618819776,
+      "fn_predicho_bajo": 0.004784688995215311
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Referido",
+      "n_alto_real": 1809,
+      "tasa_falsos_negativos": 0.16086235489220563,
+      "fn_predicho_medio": 0.15809839690436706,
+      "fn_predicho_bajo": 0.002763957987838585
+    },
+    {
+      "modelo": "Red Neuronal",
+      "canal": "Desconocido",
+      "n_alto_real": 675,
+      "tasa_falsos_negativos": 0.17185185185185184,
+      "fn_predicho_medio": 0.1674074074074074,
+      "fn_predicho_bajo": 0.0044444444444444444
+    }
+  ],
+  "b3_perfil": [
+    {
+      "canal_adquisicion": "Desconocido",
+      "tasa_rebote": 0.487,
+      "duracion_promedio_sesion": 172.608,
+      "paginas_promedio": 3.491,
+      "n_sesiones": 3.76,
+      "dias_envio": 5.749,
+      "dias_envio_max": 6.923,
+      "tasa_devoluciones": 0.207,
+      "calificacion_promedio": 3.007,
+      "suscripcion_prime": 0.093,
+      "n_ordenes": 1.877
+    },
+    {
+      "canal_adquisicion": "Email",
+      "tasa_rebote": 0.496,
+      "duracion_promedio_sesion": 171.968,
+      "paginas_promedio": 3.497,
+      "n_sesiones": 3.753,
+      "dias_envio": 5.763,
+      "dias_envio_max": 6.956,
+      "tasa_devoluciones": 0.224,
+      "calificacion_promedio": 3.004,
+      "suscripcion_prime": 0.06,
+      "n_ordenes": 1.925
+    },
+    {
+      "canal_adquisicion": "Organico",
+      "tasa_rebote": 0.509,
+      "duracion_promedio_sesion": 172.655,
+      "paginas_promedio": 3.55,
+      "n_sesiones": 3.707,
+      "dias_envio": 5.776,
+      "dias_envio_max": 6.959,
+      "tasa_devoluciones": 0.224,
+      "calificacion_promedio": 3.058,
+      "suscripcion_prime": 0.064,
+      "n_ordenes": 1.814
+    },
+    {
+      "canal_adquisicion": "Paid_Search",
+      "tasa_rebote": 0.487,
+      "duracion_promedio_sesion": 175.877,
+      "paginas_promedio": 3.522,
+      "n_sesiones": 3.724,
+      "dias_envio": 5.792,
+      "dias_envio_max": 7.018,
+      "tasa_devoluciones": 0.217,
+      "calificacion_promedio": 3.007,
+      "suscripcion_prime": 0.069,
+      "n_ordenes": 1.866
+    },
+    {
+      "canal_adquisicion": "Referido",
+      "tasa_rebote": 0.508,
+      "duracion_promedio_sesion": 172.063,
+      "paginas_promedio": 3.529,
+      "n_sesiones": 3.761,
+      "dias_envio": 5.746,
+      "dias_envio_max": 6.978,
+      "tasa_devoluciones": 0.217,
+      "calificacion_promedio": 2.983,
+      "suscripcion_prime": 0.09,
+      "n_ordenes": 1.882
+    },
+    {
+      "canal_adquisicion": "Social_Ads",
+      "tasa_rebote": 0.505,
+      "duracion_promedio_sesion": 171.211,
+      "paginas_promedio": 3.537,
+      "n_sesiones": 3.804,
+      "dias_envio": 5.743,
+      "dias_envio_max": 6.987,
+      "tasa_devoluciones": 0.222,
+      "calificacion_promedio": 3.018,
+      "suscripcion_prime": 0.098,
+      "n_ordenes": 1.902
+    }
+  ],
+  "b3_tasa_alto_por_canal": {
+    "Desconocido": 0.18498218690052068,
+    "Email": 0.16420776953295504,
+    "Organico": 0.1660983488872936,
+    "Paid_Search": 0.15342637323313651,
+    "Referido": 0.16030128489144882,
+    "Social_Ads": 0.29993799273629196
+  }
+}

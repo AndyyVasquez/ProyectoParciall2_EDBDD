@@ -1,0 +1,81 @@
+{
+  "usuarios": {
+    "tabla": "usuarios",
+    "filas_originales": 804000,
+    "duplicados_eliminados": 4000,
+    "filas_finales": 800000,
+    "nulos_originales": {
+      "edad": 47619,
+      "canal_adquisicion": 48351
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "edad": 11949
+    },
+    "categorias_corregidas": {
+      "canal_adquisicion": 37669
+    }
+  },
+  "sesiones_web": {
+    "tabla": "sesiones_web",
+    "filas_originales": 3060000,
+    "duplicados_eliminados": 60000,
+    "filas_finales": 3000000,
+    "nulos_originales": {
+      "duracion_seg": 180366,
+      "paginas_vistas": 180828,
+      "dispositivo_os": 183453
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "duracion_seg": 44988,
+      "paginas_vistas": 45027
+    },
+    "categorias_corregidas": {
+      "dispositivo_os": 141219
+    }
+  },
+  "ordenes_compra": {
+    "tabla": "ordenes_compra",
+    "filas_originales": 1530000,
+    "duplicados_eliminados": 30000,
+    "filas_finales": 1500000,
+    "nulos_originales": {
+      "total_pagado": 90131,
+      "calificacion_estrellas": 90687
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "total_pagado": 22691,
+      "calificacion_estrellas": 22583
+    },
+    "categorias_corregidas": {}
+  },
+  "integrado": {
+    "filas": 800000,
+    "columnas": [
+      "user_id",
+      "edad",
+      "canal_adquisicion",
+      "suscripcion_prime",
+      "riesgo_abandono",
+      "n_sesiones",
+      "duracion_promedio_sesion",
+      "paginas_promedio",
+      "tasa_rebote",
+      "os_principal",
+      "n_ordenes",
+      "gasto_total",
+      "ticket_promedio",
+      "dias_envio",
+      "dias_envio_max",
+      "tasa_devoluciones",
+      "calificacion_promedio",
+      "sin_compras",
+      "sin_sesiones",
+      "ordenes_por_sesion"
+    ],
+    "distribucion_clases": {
+      "0": 385606,
+      "1": 263492,
+      "2": 150902
+    }
+  }
+}

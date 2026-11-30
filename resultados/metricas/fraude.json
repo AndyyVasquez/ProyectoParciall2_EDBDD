@@ -1,0 +1,519 @@
+{
+  "tamanos": {
+    "train": 420000,
+    "val": 90000,
+    "test": 90000
+  },
+  "metricas_test": {
+    "Regresión Logística": {
+      "roc_auc": 0.7160068523389823,
+      "pr_auc": 0.21928243152091573,
+      "f1": 0.07384509702902284,
+      "recall": 0.03902704665093484,
+      "precision": 0.6847133757961783,
+      "fpr": 0.0011717224319750033,
+      "accuracy": 0.9400777777777778,
+      "log_loss": 0.2072315812110901
+    },
+    "XGBoost": {
+      "roc_auc": 0.7168576262360707,
+      "pr_auc": 0.2189453991021552,
+      "f1": 0.08136170212765957,
+      "recall": 0.043383554184062444,
+      "precision": 0.6530054644808743,
+      "fpr": 0.0015031186753618729,
+      "accuracy": 0.9400333333333334,
+      "log_loss": 0.2067316472530365
+    },
+    "Red Neuronal": {
+      "roc_auc": 0.7126812423106998,
+      "pr_auc": 0.21855347083809393,
+      "f1": 0.09012658227848101,
+      "recall": 0.048466146306044657,
+      "precision": 0.6418269230769231,
+      "fpr": 0.0017635014380229846,
+      "accuracy": 0.9401,
+      "log_loss": 0.20755259692668915
+    }
+  },
+  "convergencia": {
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 20,
+      "convergio": true
+    },
+    "xgb": {
+      "n_estimators_techo": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 94,
+      "arboles_construidos": 144
+    },
+    "red": {
+      "capas_ocultas": [
+        128,
+        64,
+        32
+      ],
+      "epocas_entrenadas": 50,
+      "epoca_optima": 2,
+      "val_loss_optima": 0.20588059723377228,
+      "min_epocas": 50,
+      "paciencia": 15,
+      "epoca_inicio_sobreajuste": 3
+    }
+  },
+  "curva_lr": [
+    {
+      "iteraciones": 5,
+      "train_loss": 0.20874717831611633,
+      "val_loss": 0.2087395340204239,
+      "n_iter_real": 5
+    },
+    {
+      "iteraciones": 10,
+      "train_loss": 0.20588484406471252,
+      "val_loss": 0.20572873950004578,
+      "n_iter_real": 10
+    },
+    {
+      "iteraciones": 20,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 35,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 50,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 75,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 100,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 150,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 200,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 250,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    },
+    {
+      "iteraciones": 300,
+      "train_loss": 0.20565684139728546,
+      "val_loss": 0.20554986596107483,
+      "n_iter_real": 20
+    }
+  ],
+  "a1_umbrales": [
+    {
+      "modelo": "Regresión Logística",
+      "umbral_elegido": 0.25,
+      "criterio": "no existe umbral que cumpla ambas metas; se maximiza recall con FPR < 1.5%",
+      "test_recall": 0.14630604465420222,
+      "test_fpr": 0.015066693493981608,
+      "test_precision": 0.3876863876863877,
+      "umbral_max_con_recall_80": 0.03,
+      "fpr_en_umbral_recall_80": 0.6620823519664817,
+      "en_0.65": {
+        "recall": 0.010346705391178072,
+        "fpr": 0.00022487602229823294,
+        "precision": 0.75
+      },
+      "en_0.82": {
+        "recall": 0.0007260845888546016,
+        "fpr": 0.0,
+        "precision": 1.0
+      },
+      "factibles_en_validacion": 0
+    },
+    {
+      "modelo": "XGBoost",
+      "umbral_elegido": 0.26,
+      "criterio": "no existe umbral que cumpla ambas metas; se maximiza recall con FPR < 1.5%",
+      "test_recall": 0.14721365039027046,
+      "test_fpr": 0.014829981891562415,
+      "test_precision": 0.39292635658914726,
+      "umbral_max_con_recall_80": 0.03,
+      "fpr_en_umbral_recall_80": 0.7000035506740363,
+      "en_0.65": {
+        "recall": 0.011435832274459974,
+        "fpr": 0.0002840539229030311,
+        "precision": 0.7241379310344828
+      },
+      "en_0.82": {
+        "recall": 0.0003630422944273008,
+        "fpr": 0.0,
+        "precision": 1.0
+      },
+      "factibles_en_validacion": 0
+    },
+    {
+      "modelo": "Red Neuronal",
+      "umbral_elegido": 0.26,
+      "criterio": "no existe umbral que cumpla ambas metas; se maximiza recall con FPR < 1.5%",
+      "test_recall": 0.14830277727355237,
+      "test_fpr": 0.015149542554828324,
+      "test_precision": 0.38960419647114924,
+      "umbral_max_con_recall_80": 0.03,
+      "fpr_en_umbral_recall_80": 0.6089405972233729,
+      "en_0.65": {
+        "recall": 0.012888001452169178,
+        "fpr": 0.00030772508314495036,
+        "precision": 0.7319587628865979
+      },
+      "en_0.82": {
+        "recall": 0.0,
+        "fpr": 0.0,
+        "precision": 0.0
+      },
+      "factibles_en_validacion": 0
+    }
+  ],
+  "a1_techo_ruido": {
+    "prevalencia_observada": 0.06121666666666667,
+    "prevalencia_real_estimada": 0.04764604810996564,
+    "proporcion_etiquetas_fraude_que_son_ruido": 0.23335653599265746,
+    "recall_maximo_teorico_con_fpr_1.5%": 0.7701438120472324
+  },
+  "a2_mejora_pr_auc": {
+    "Regresión Logística": {
+      "pr_auc": 0.21928243152091573,
+      "mejora_absoluta": 0.0,
+      "mejora_relativa_%": 0.0
+    },
+    "XGBoost": {
+      "pr_auc": 0.2189453991021552,
+      "mejora_absoluta": -0.0003370324187605134,
+      "mejora_relativa_%": -0.15369786645601513
+    },
+    "Red Neuronal": {
+      "pr_auc": 0.21855347083809393,
+      "mejora_absoluta": -0.0007289606828217998,
+      "mejora_relativa_%": -0.3324300436500227
+    }
+  },
+  "a2_top_interacciones": [
+    {
+      "variable_1": "log_monto",
+      "variable_2": "ratio_monto_cliente",
+      "interaccion_media_abs": 0.03086995892226696
+    },
+    {
+      "variable_1": "madrugada",
+      "variable_2": "score_buro",
+      "interaccion_media_abs": 0.02560591883957386
+    },
+    {
+      "variable_1": "log_monto",
+      "variable_2": "score_buro",
+      "interaccion_media_abs": 0.024193445220589638
+    },
+    {
+      "variable_1": "log_monto",
+      "variable_2": "madrugada",
+      "interaccion_media_abs": 0.0210176520049572
+    },
+    {
+      "variable_1": "log_monto",
+      "variable_2": "intentos_pin",
+      "interaccion_media_abs": 0.020003153011202812
+    },
+    {
+      "variable_1": "log_monto",
+      "variable_2": "riesgo_historico",
+      "interaccion_media_abs": 0.018157726153731346
+    },
+    {
+      "variable_1": "madrugada",
+      "variable_2": "riesgo_historico",
+      "interaccion_media_abs": 0.017698034644126892
+    },
+    {
+      "variable_1": "intentos_pin",
+      "variable_2": "score_buro",
+      "interaccion_media_abs": 0.015517585910856724
+    },
+    {
+      "variable_1": "score_buro",
+      "variable_2": "riesgo_historico",
+      "interaccion_media_abs": 0.014582549221813679
+    },
+    {
+      "variable_1": "intentos_pin",
+      "variable_2": "riesgo_historico",
+      "interaccion_media_abs": 0.012237736023962498
+    }
+  ],
+  "a2_efectos_principales": {
+    "intentos_pin": 0.2918977737426758,
+    "madrugada": 0.27277466654777527,
+    "log_monto": 0.2560708224773407,
+    "score_buro": 0.1548738330602646,
+    "riesgo_historico": 0.12434260547161102,
+    "hora": 0.05606043338775635,
+    "ratio_monto_cliente": 0.024791467934846878,
+    "categoria_mcc": 0.008677194826304913,
+    "log_ingreso": 0.007008758839219809,
+    "n_tx_comercio": 0.006522331386804581
+  },
+  "a2_combinaciones": [
+    {
+      "monto_alto": 0,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 0,
+      "n": 26853,
+      "tasa_fraude": 0.03332960935463449,
+      "prob_Regresión Logística": 0.03279735893011093,
+      "prob_XGBoost": 0.034085217863321304,
+      "prob_Red Neuronal": 0.030554164201021194
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 0,
+      "n": 29943,
+      "tasa_fraude": 0.03566776876064522,
+      "prob_Regresión Logística": 0.03299233689904213,
+      "prob_XGBoost": 0.03421885520219803,
+      "prob_Red Neuronal": 0.02971472404897213
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 0,
+      "n": 7138,
+      "tasa_fraude": 0.07046791818436537,
+      "prob_Regresión Logística": 0.08201410621404648,
+      "prob_XGBoost": 0.0778515413403511,
+      "prob_Red Neuronal": 0.07370741665363312
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 0,
+      "n": 7862,
+      "tasa_fraude": 0.08165861104044772,
+      "prob_Regresión Logística": 0.081914983689785,
+      "prob_XGBoost": 0.07833157479763031,
+      "prob_Red Neuronal": 0.07093431055545807
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 0,
+      "n": 3174,
+      "tasa_fraude": 0.08286074354127285,
+      "prob_Regresión Logística": 0.08141202479600906,
+      "prob_XGBoost": 0.08432243019342422,
+      "prob_Red Neuronal": 0.07254185527563095
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 0,
+      "n": 2646,
+      "tasa_fraude": 0.08692365835222977,
+      "prob_Regresión Logística": 0.08154525607824326,
+      "prob_XGBoost": 0.0839441791176796,
+      "prob_Red Neuronal": 0.07459957152605057
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 1,
+      "n": 4096,
+      "tasa_fraude": 0.103515625,
+      "prob_Regresión Logística": 0.11528947204351425,
+      "prob_XGBoost": 0.10720454901456833,
+      "prob_Red Neuronal": 0.10672757774591446
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 1,
+      "n": 3622,
+      "tasa_fraude": 0.10795140806184428,
+      "prob_Regresión Logística": 0.11443064361810684,
+      "prob_XGBoost": 0.10656798630952835,
+      "prob_Red Neuronal": 0.10778212547302246
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 0,
+      "n": 848,
+      "tasa_fraude": 0.1792452830188679,
+      "prob_Regresión Logística": 0.18343909084796906,
+      "prob_XGBoost": 0.2029205560684204,
+      "prob_Red Neuronal": 0.18607737123966217
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 1,
+      "n": 360,
+      "tasa_fraude": 0.21944444444444444,
+      "prob_Regresión Logística": 0.21975788474082947,
+      "prob_XGBoost": 0.2368098795413971,
+      "prob_Red Neuronal": 0.2255512923002243
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 1,
+      "n": 978,
+      "tasa_fraude": 0.22188139059304704,
+      "prob_Regresión Logística": 0.23422354459762573,
+      "prob_XGBoost": 0.2270462065935135,
+      "prob_Red Neuronal": 0.23088376224040985
+    },
+    {
+      "monto_alto": 0,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 1,
+      "n": 1115,
+      "tasa_fraude": 0.2304932735426009,
+      "prob_Regresión Logística": 0.23759040236473083,
+      "prob_XGBoost": 0.2288036346435547,
+      "prob_Red Neuronal": 0.2338746190071106
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 0,
+      "n": 731,
+      "tasa_fraude": 0.23119015047879618,
+      "prob_Regresión Logística": 0.1864144206047058,
+      "prob_XGBoost": 0.20768673717975616,
+      "prob_Red Neuronal": 0.19132594764232635
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 0,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 1,
+      "n": 431,
+      "tasa_fraude": 0.2668213457076566,
+      "prob_Regresión Logística": 0.23523645102977753,
+      "prob_XGBoost": 0.25106313824653625,
+      "prob_Red Neuronal": 0.24133743345737457
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 1,
+      "pin_fallido": 1,
+      "n": 93,
+      "tasa_fraude": 0.4838709677419355,
+      "prob_Regresión Logística": 0.4274195730686188,
+      "prob_XGBoost": 0.44053035974502563,
+      "prob_Red Neuronal": 0.44305258989334106
+    },
+    {
+      "monto_alto": 1,
+      "madrugada": 1,
+      "mcc_alto_riesgo": 0,
+      "pin_fallido": 1,
+      "n": 110,
+      "tasa_fraude": 0.5363636363636364,
+      "prob_Regresión Logística": 0.4484540820121765,
+      "prob_XGBoost": 0.46530038118362427,
+      "prob_Red Neuronal": 0.4764881432056427
+    }
+  ],
+  "a3_historia_resumen": [
+    {
+      "epoca": 1,
+      "train_loss": 0.20599274337291718,
+      "val_loss": 0.20611797273159027,
+      "val_pr_auc": 0.22506590494807097
+    },
+    {
+      "epoca": 2,
+      "train_loss": 0.20502620935440063,
+      "val_loss": 0.20588059723377228,
+      "val_pr_auc": 0.22696802664025933
+    },
+    {
+      "epoca": 3,
+      "train_loss": 0.2046855390071869,
+      "val_loss": 0.2060582935810089,
+      "val_pr_auc": 0.22714443178965585
+    },
+    {
+      "epoca": 4,
+      "train_loss": 0.20443111658096313,
+      "val_loss": 0.20623844861984253,
+      "val_pr_auc": 0.22665062212853243
+    },
+    {
+      "epoca": 5,
+      "train_loss": 0.2041577696800232,
+      "val_loss": 0.20644323527812958,
+      "val_pr_auc": 0.225935908858843
+    },
+    {
+      "epoca": 10,
+      "train_loss": 0.20275528728961945,
+      "val_loss": 0.20740438997745514,
+      "val_pr_auc": 0.22210554806782298
+    },
+    {
+      "epoca": 20,
+      "train_loss": 0.19869455695152283,
+      "val_loss": 0.21130594611167908,
+      "val_pr_auc": 0.20549757620173204
+    },
+    {
+      "epoca": 30,
+      "train_loss": 0.1951289027929306,
+      "val_loss": 0.21683557331562042,
+      "val_pr_auc": 0.18920892410398285
+    },
+    {
+      "epoca": 50,
+      "train_loss": 0.19097255170345306,
+      "val_loss": 0.22539177536964417,
+      "val_pr_auc": 0.1684745355404529
+    }
+  ]
+}

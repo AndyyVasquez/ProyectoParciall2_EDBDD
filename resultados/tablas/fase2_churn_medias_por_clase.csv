@@ -1,0 +1,14 @@
+variable,Riesgo Bajo (0),Riesgo Medio (1),Riesgo Alto (2)
+edad,48.289,44.961,41.874
+n_sesiones,3.75,3.749,3.752
+duracion_promedio_sesion,284.244,227.384,170.729
+paginas_promedio,7.501,5.507,3.531
+tasa_rebote,0.18,0.34,0.501
+n_ordenes,1.877,1.872,1.876
+gasto_total,1530.052,1249.961,1025.775
+ticket_promedio,881.051,720.495,590.763
+dias_envio,2.312,4.019,5.798
+dias_envio_max,2.996,5.024,7.017
+tasa_devoluciones,0.04,0.13,0.22
+calificacion_promedio,4.569,3.841,3.004
+suscripcion_prime,0.496,0.202,0.08

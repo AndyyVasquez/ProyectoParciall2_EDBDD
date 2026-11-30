@@ -1,0 +1,5 @@
+variable,auc_univariada,coef_estandarizado,peso_relativo
+voltaje_v,0.5211,0.1306,0.0434
+corriente_a,0.8807,2.2637,0.7518
+factor_potencia,0.548,0.2971,0.0987
+temperatura_c,0.552,0.3195,0.1061

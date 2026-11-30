@@ -1,0 +1,9 @@
+variable,grupo,media_riesgo_medio,media_riesgo_alto,d_cohen,auc_univariada,direccion
+paginas_promedio,Navegación,5.498,3.5261,-1.5367,0.8666,menor en Alto
+calificacion_promedio,Logística,3.833,3.0143,-1.3936,0.8088,menor en Alto
+dias_envio,Logística,4.0226,5.7598,1.0249,0.7508,mayor en Alto
+dias_envio_max,Logística,5.0443,6.9765,0.8686,0.7073,mayor en Alto
+duracion_promedio_sesion,Navegación,227.8284,172.4965,-0.6513,0.6919,menor en Alto
+tasa_rebote,Navegación,0.3419,0.5009,0.5468,0.6552,mayor en Alto
+tasa_devoluciones,Logística,0.1286,0.2202,0.3148,0.5663,mayor en Alto
+n_sesiones,Navegación,3.7419,3.758,0.0083,0.5031,mayor en Alto

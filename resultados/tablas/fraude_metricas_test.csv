@@ -1,0 +1,4 @@
+modelo,roc_auc,pr_auc,f1,recall,precision,fpr,accuracy,log_loss
+Regresión Logística,0.716,0.2193,0.0738,0.039,0.6847,0.0012,0.9401,0.2072
+XGBoost,0.7169,0.2189,0.0814,0.0434,0.653,0.0015,0.94,0.2067
+Red Neuronal,0.7127,0.2186,0.0901,0.0485,0.6418,0.0018,0.9401,0.2076

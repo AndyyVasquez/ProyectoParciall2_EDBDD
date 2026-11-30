@@ -1,0 +1,37 @@
+[
+  {
+    "archivo": "fraude_convergencia.png",
+    "titulo": "Fraude: curvas de convergencia (LR, XGBoost y Red Neuronal)",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fraude_a1_umbrales.png",
+    "titulo": "Fraude (A1): recall y tasa de falsos positivos según el umbral",
+    "descripcion": "Líneas punteadas = metas (recall 80%, FPR 1.5%; la FPR está multiplicada por 10). Líneas grises = umbrales 0.65 y 0.82."
+  },
+  {
+    "archivo": "fraude_a2_roc_pr.png",
+    "titulo": "Fraude (A1/A2): curvas ROC (zoom FPR < 20%) y Precision-Recall en prueba",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fraude_matrices_confusion.png",
+    "titulo": "Fraude: matrices de confusión en prueba con el umbral operativo elegido",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fraude_a2_interacciones.png",
+    "titulo": "Fraude (A2): interacciones y efectos principales según SHAP de XGBoost",
+    "descripcion": ""
+  },
+  {
+    "archivo": "fraude_a2_combinaciones.png",
+    "titulo": "Fraude (A2): tasa real vs. probabilidad predicha por combinación de factores",
+    "descripcion": "Código: M = monto alto (decil superior), N = madrugada (01-05 h), R = MCC de alto riesgo (Cripto, Gaming, Electrónica), P = al menos un intento de PIN fallido; 1 = presente."
+  },
+  {
+    "archivo": "fraude_a3_sobreajuste.png",
+    "titulo": "Fraude (A3): divergencia entre train_loss y val_loss de la red neuronal",
+    "descripcion": ""
+  }
+]

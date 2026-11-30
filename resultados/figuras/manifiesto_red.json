@@ -1,0 +1,27 @@
+[
+  {
+    "archivo": "red_convergencia.png",
+    "titulo": "Red eléctrica: curvas de convergencia (LR, XGBoost y Red Neuronal)",
+    "descripcion": ""
+  },
+  {
+    "archivo": "red_matrices_confusion.png",
+    "titulo": "Red eléctrica: matrices de confusión de los tres modelos en prueba",
+    "descripcion": ""
+  },
+  {
+    "archivo": "red_c2_pca.png",
+    "titulo": "Red eléctrica (C2): cargas del PCA físico y separación entre carga nominal y elevada",
+    "descripcion": ""
+  },
+  {
+    "archivo": "red_c3_infraestructura.png",
+    "titulo": "Red eléctrica (C3): error de clasificación y frecuencia de eventos críticos según antigüedad",
+    "descripcion": ""
+  },
+  {
+    "archivo": "red_c1_sobrecarga.png",
+    "titulo": "Red eléctrica (C1): recall y precisión de la Red Neuronal para la Clase 2 por escenario",
+    "descripcion": ""
+  }
+]

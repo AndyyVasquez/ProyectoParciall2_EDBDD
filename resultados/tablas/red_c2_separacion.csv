@@ -1,0 +1,5 @@
+componente,varianza_explicada,auc_nominal_vs_elevada,media_Nominal,media_Elevada,media_Sobrecarga critica
+PC1,0.2509,0.7212,-0.2163,0.5019,0.9084
+PC2,0.2503,0.5417,0.0408,-0.0919,-0.1831
+PC3,0.2495,0.7041,-0.1995,0.4388,0.9469
+PC4,0.2494,0.7259,0.216,-0.5002,-0.911

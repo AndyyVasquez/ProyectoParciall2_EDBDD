@@ -1,0 +1,567 @@
+{
+  "tamanos": {
+    "train": 420000,
+    "val": 90000,
+    "test": 90000
+  },
+  "metricas_test": {
+    "Regresión Logística": {
+      "accuracy": 0.8436444444444444,
+      "f1_macro": 0.6862271170683849,
+      "f1_ponderado": 0.8359889849891191,
+      "log_loss": 0.39719703793525696,
+      "por_clase": {
+        "Nominal": {
+          "precision": 0.891495177081375,
+          "recall": 0.9420664150251387,
+          "f1-score": 0.9160833964899767,
+          "support": 65437.0
+        },
+        "Elevada": {
+          "precision": 0.6736015285001592,
+          "recall": 0.6317570930811349,
+          "f1-score": 0.6520086304325491,
+          "support": 20090.0
+        },
+        "Sobrecarga critica": {
+          "precision": 0.7914385266301642,
+          "recall": 0.35546613011401745,
+          "f1-score": 0.4905893242826288,
+          "support": 4473.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          61646,
+          3791,
+          0
+        ],
+        [
+          6979,
+          12692,
+          419
+        ],
+        [
+          524,
+          2359,
+          1590
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.8661,
+      "f1_macro": 0.7366368788061383,
+      "f1_ponderado": 0.8602179101396538,
+      "log_loss": 0.31880325078964233,
+      "por_clase": {
+        "Nominal": {
+          "precision": 0.9049934867564047,
+          "recall": 0.955514464293901,
+          "f1-score": 0.9295680421030722,
+          "support": 65437.0
+        },
+        "Elevada": {
+          "precision": 0.7301674143779407,
+          "recall": 0.6643106022896964,
+          "f1-score": 0.6956839032527106,
+          "support": 20090.0
+        },
+        "Sobrecarga critica": {
+          "precision": 0.7891337386018237,
+          "recall": 0.4643416051866756,
+          "f1-score": 0.5846586910626319,
+          "support": 4473.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          62526,
+          2911,
+          0
+        ],
+        [
+          6189,
+          13346,
+          555
+        ],
+        [
+          375,
+          2021,
+          2077
+        ]
+      ]
+    },
+    "Red Neuronal": {
+      "accuracy": 0.8662666666666666,
+      "f1_macro": 0.7395233901899841,
+      "f1_ponderado": 0.8595702056514833,
+      "log_loss": 0.32409119606018066,
+      "por_clase": {
+        "Nominal": {
+          "precision": 0.9002978321257767,
+          "recall": 0.9608478383788988,
+          "f1-score": 0.9295878765477731,
+          "support": 65437.0
+        },
+        "Elevada": {
+          "precision": 0.7440599769319493,
+          "recall": 0.6422100547536087,
+          "f1-score": 0.6893935345979161,
+          "support": 20090.0
+        },
+        "Sobrecarga critica": {
+          "precision": 0.7749822820694543,
+          "recall": 0.48893360160965793,
+          "f1-score": 0.5995887594242632,
+          "support": 4473.0
+        }
+      },
+      "matriz_confusion": [
+        [
+          62875,
+          2562,
+          0
+        ],
+        [
+          6553,
+          12902,
+          635
+        ],
+        [
+          410,
+          1876,
+          2187
+        ]
+      ]
+    }
+  },
+  "convergencia": {
+    "lr": {
+      "max_iter": 300,
+      "iteraciones_usadas": 18,
+      "convergio": true
+    },
+    "xgb": {
+      "n_estimators_techo": 1000,
+      "learning_rate": 0.05,
+      "mejor_iteracion": 488,
+      "arboles_construidos": 538
+    },
+    "red": {
+      "capas_ocultas": [
+        128,
+        64,
+        32
+      ],
+      "epocas_entrenadas": 50,
+      "epoca_optima": 32,
+      "val_loss_optima": 0.32763662934303284,
+      "min_epocas": 50,
+      "paciencia": 15
+    }
+  },
+  "c1": [
+    {
+      "escenario": "Global (todo el conjunto de prueba)",
+      "modelo": "Regresión Logística",
+      "n": 90000,
+      "n_clase2_real": 4473,
+      "recall_clase2": 0.35546613011401745,
+      "precision_clase2": 0.7914385266301642
+    },
+    {
+      "escenario": "Global (todo el conjunto de prueba)",
+      "modelo": "XGBoost",
+      "n": 90000,
+      "n_clase2_real": 4473,
+      "recall_clase2": 0.4643416051866756,
+      "precision_clase2": 0.7891337386018237
+    },
+    {
+      "escenario": "Global (todo el conjunto de prueba)",
+      "modelo": "Red Neuronal",
+      "n": 90000,
+      "n_clase2_real": 4473,
+      "recall_clase2": 0.48893360160965793,
+      "precision_clase2": 0.7749822820694543
+    },
+    {
+      "escenario": "Global (todo el conjunto de prueba)",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 90000,
+      "n_clase2_real": 4473,
+      "recall_clase2": 0.5729935166554885,
+      "precision_clase2": 0.6622739018087855
+    },
+    {
+      "escenario": "Zonas industriales, T > 30 °C",
+      "modelo": "Regresión Logística",
+      "n": 4839,
+      "n_clase2_real": 880,
+      "recall_clase2": 0.3965909090909091,
+      "precision_clase2": 0.8173302107728337
+    },
+    {
+      "escenario": "Zonas industriales, T > 30 °C",
+      "modelo": "XGBoost",
+      "n": 4839,
+      "n_clase2_real": 880,
+      "recall_clase2": 0.5102272727272728,
+      "precision_clase2": 0.7932862190812721
+    },
+    {
+      "escenario": "Zonas industriales, T > 30 °C",
+      "modelo": "Red Neuronal",
+      "n": 4839,
+      "n_clase2_real": 880,
+      "recall_clase2": 0.5397727272727273,
+      "precision_clase2": 0.7799671592775042
+    },
+    {
+      "escenario": "Zonas industriales, T > 30 °C",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 4839,
+      "n_clase2_real": 880,
+      "recall_clase2": 0.6443181818181818,
+      "precision_clase2": 0.6758045292014303
+    },
+    {
+      "escenario": "Norte_Industrial, T > 30 °C",
+      "modelo": "Regresión Logística",
+      "n": 2663,
+      "n_clase2_real": 477,
+      "recall_clase2": 0.4109014675052411,
+      "precision_clase2": 0.8412017167381974
+    },
+    {
+      "escenario": "Norte_Industrial, T > 30 °C",
+      "modelo": "XGBoost",
+      "n": 2663,
+      "n_clase2_real": 477,
+      "recall_clase2": 0.5136268343815513,
+      "precision_clase2": 0.7954545454545454
+    },
+    {
+      "escenario": "Norte_Industrial, T > 30 °C",
+      "modelo": "Red Neuronal",
+      "n": 2663,
+      "n_clase2_real": 477,
+      "recall_clase2": 0.5555555555555556,
+      "precision_clase2": 0.7840236686390533
+    },
+    {
+      "escenario": "Norte_Industrial, T > 30 °C",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 2663,
+      "n_clase2_real": 477,
+      "recall_clase2": 0.6645702306079665,
+      "precision_clase2": 0.6951754385964912
+    },
+    {
+      "escenario": "Bajio_Manufactura, T > 30 °C",
+      "modelo": "Regresión Logística",
+      "n": 2176,
+      "n_clase2_real": 403,
+      "recall_clase2": 0.37965260545905705,
+      "precision_clase2": 0.788659793814433
+    },
+    {
+      "escenario": "Bajio_Manufactura, T > 30 °C",
+      "modelo": "XGBoost",
+      "n": 2176,
+      "n_clase2_real": 403,
+      "recall_clase2": 0.5062034739454094,
+      "precision_clase2": 0.7906976744186046
+    },
+    {
+      "escenario": "Bajio_Manufactura, T > 30 °C",
+      "modelo": "Red Neuronal",
+      "n": 2176,
+      "n_clase2_real": 403,
+      "recall_clase2": 0.5210918114143921,
+      "precision_clase2": 0.7749077490774908
+    },
+    {
+      "escenario": "Bajio_Manufactura, T > 30 °C",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 2176,
+      "n_clase2_real": 403,
+      "recall_clase2": 0.6203473945409429,
+      "precision_clase2": 0.6527415143603134
+    },
+    {
+      "escenario": "Zonas industriales, T <= 30 °C",
+      "modelo": "Regresión Logística",
+      "n": 29430,
+      "n_clase2_real": 2475,
+      "recall_clase2": 0.41333333333333333,
+      "precision_clase2": 0.78996138996139
+    },
+    {
+      "escenario": "Zonas industriales, T <= 30 °C",
+      "modelo": "XGBoost",
+      "n": 29430,
+      "n_clase2_real": 2475,
+      "recall_clase2": 0.5204040404040404,
+      "precision_clase2": 0.8131313131313131
+    },
+    {
+      "escenario": "Zonas industriales, T <= 30 °C",
+      "modelo": "Red Neuronal",
+      "n": 29430,
+      "n_clase2_real": 2475,
+      "recall_clase2": 0.5486868686868687,
+      "precision_clase2": 0.7955477445811365
+    },
+    {
+      "escenario": "Zonas industriales, T <= 30 °C",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 29430,
+      "n_clase2_real": 2475,
+      "recall_clase2": 0.6250505050505051,
+      "precision_clase2": 0.691551184622262
+    },
+    {
+      "escenario": "Zonas no industriales, T > 30 °C",
+      "modelo": "Regresión Logística",
+      "n": 7908,
+      "n_clase2_real": 364,
+      "recall_clase2": 0.16483516483516483,
+      "precision_clase2": 0.7894736842105263
+    },
+    {
+      "escenario": "Zonas no industriales, T > 30 °C",
+      "modelo": "XGBoost",
+      "n": 7908,
+      "n_clase2_real": 364,
+      "recall_clase2": 0.24725274725274726,
+      "precision_clase2": 0.6766917293233082
+    },
+    {
+      "escenario": "Zonas no industriales, T > 30 °C",
+      "modelo": "Red Neuronal",
+      "n": 7908,
+      "n_clase2_real": 364,
+      "recall_clase2": 0.26373626373626374,
+      "precision_clase2": 0.631578947368421
+    },
+    {
+      "escenario": "Zonas no industriales, T > 30 °C",
+      "modelo": "Red Neuronal (umbral clase 2 = 0.35)",
+      "n": 7908,
+      "n_clase2_real": 364,
+      "recall_clase2": 0.3708791208791209,
+      "precision_clase2": 0.5075187969924813
+    }
+  ],
+  "c1_umbral_clase2": 0.35,
+  "c2_cargas": [
+    {
+      "index": "voltaje_v",
+      "PC1": 0.6175,
+      "PC2": -0.2386,
+      "PC3": 0.1747,
+      "PC4": 0.7288
+    },
+    {
+      "index": "corriente_a",
+      "PC1": 0.6307,
+      "PC2": -0.1321,
+      "PC3": 0.3736,
+      "PC4": -0.6672
+    },
+    {
+      "index": "factor_potencia",
+      "PC1": -0.0166,
+      "PC2": 0.8096,
+      "PC3": 0.5692,
+      "PC4": 0.1427
+    },
+    {
+      "index": "temperatura_c",
+      "PC1": -0.4696,
+      "PC2": -0.5198,
+      "PC3": 0.7113,
+      "PC4": 0.0573
+    }
+  ],
+  "c2_varianza": [
+    0.25085466566946407,
+    0.2502729109791268,
+    0.24948568574827354,
+    0.24938673760313565
+  ],
+  "c2_separacion": [
+    {
+      "componente": "PC1",
+      "varianza_explicada": 0.25085466566946407,
+      "auc_nominal_vs_elevada": 0.7212115659545324,
+      "media_Nominal": -0.21629940536730935,
+      "media_Elevada": 0.5018954878204556,
+      "media_Sobrecarga critica": 0.9084222778128361
+    },
+    {
+      "componente": "PC2",
+      "varianza_explicada": 0.2502729109791268,
+      "auc_nominal_vs_elevada": 0.5417457904524301,
+      "media_Nominal": 0.04075382520481705,
+      "media_Elevada": -0.09190095572712617,
+      "media_Sobrecarga critica": -0.18312474100296933
+    },
+    {
+      "componente": "PC3",
+      "varianza_explicada": 0.24948568574827354,
+      "auc_nominal_vs_elevada": 0.7041320933633545,
+      "media_Nominal": -0.19953829869503373,
+      "media_Elevada": 0.43876831151540846,
+      "media_Sobrecarga critica": 0.9469146269688585
+    },
+    {
+      "componente": "PC4",
+      "varianza_explicada": 0.24938673760313565,
+      "auc_nominal_vs_elevada": 0.7258804374274753,
+      "media_Nominal": 0.2159660629394397,
+      "media_Elevada": -0.5002450979839387,
+      "media_Sobrecarga critica": -0.9109621734403706
+    }
+  ],
+  "c3_error": [
+    {
+      "modelo": "Regresión Logística",
+      "grupo": "Antes de 2005",
+      "n": 27260,
+      "tasa_error": 0.15220102714600148,
+      "recall_clase2": 0.3549407114624506,
+      "error_en_clase2_real": 0.6450592885375495
+    },
+    {
+      "modelo": "Regresión Logística",
+      "grupo": "2005 o posterior",
+      "n": 62740,
+      "tasa_error": 0.15816066305387314,
+      "recall_clase2": 0.35567331670822944,
+      "error_en_clase2_real": 0.6443266832917706
+    },
+    {
+      "modelo": "XGBoost",
+      "grupo": "Antes de 2005",
+      "n": 27260,
+      "tasa_error": 0.12956713132795306,
+      "recall_clase2": 0.4743083003952569,
+      "error_en_clase2_real": 0.525691699604743
+    },
+    {
+      "modelo": "XGBoost",
+      "grupo": "2005 o posterior",
+      "n": 62740,
+      "tasa_error": 0.1357825948358304,
+      "recall_clase2": 0.46041147132169574,
+      "error_en_clase2_real": 0.5395885286783042
+    },
+    {
+      "modelo": "Red Neuronal",
+      "grupo": "Antes de 2005",
+      "n": 27260,
+      "tasa_error": 0.13169479090242112,
+      "recall_clase2": 0.49881422924901186,
+      "error_en_clase2_real": 0.5011857707509881
+    },
+    {
+      "modelo": "Red Neuronal",
+      "grupo": "2005 o posterior",
+      "n": 62740,
+      "tasa_error": 0.1346190627988524,
+      "recall_clase2": 0.4850374064837905,
+      "error_en_clase2_real": 0.5149625935162094
+    }
+  ],
+  "c3_frecuencia": [
+    {
+      "pre_2005": 0,
+      "tasa_critica": 0.050462369898478264,
+      "tasa_elevada_o_mas": 0.27560214945054384,
+      "lecturas": 3125636,
+      "grupo": "2005 o posterior"
+    },
+    {
+      "pre_2005": 1,
+      "tasa_critica": 0.0479763730714716,
+      "tasa_elevada_o_mas": 0.2668434272143333,
+      "lecturas": 1374364,
+      "grupo": "Antes de 2005"
+    }
+  ],
+  "c3_chi2": {
+    "chi2": 124.85412479095243,
+    "p_valor": 5.477703536459728e-29
+  },
+  "c3_por_zona": [
+    {
+      "zona": "Bajio_Manufactura",
+      "2005 o posterior": 0.09734086733505143,
+      "Antes de 2005": 0.09700714612064568,
+      "subestaciones_modernas": 25,
+      "subestaciones_pre_2005": 10
+    },
+    {
+      "zona": "Centro_Urbano",
+      "2005 o posterior": 0.020769515977346397,
+      "Antes de 2005": 0.020138993671616357,
+      "subestaciones_modernas": 28,
+      "subestaciones_pre_2005": 15
+    },
+    {
+      "zona": "Costa_Turistica",
+      "2005 o posterior": 0.020530495552731894,
+      "Antes de 2005": 0.01994766244130584,
+      "subestaciones_modernas": 28,
+      "subestaciones_pre_2005": 12
+    },
+    {
+      "zona": "Norte_Industrial",
+      "2005 o posterior": 0.09733972961186219,
+      "Antes de 2005": 0.09748783064093189,
+      "subestaciones_modernas": 29,
+      "subestaciones_pre_2005": 12
+    },
+    {
+      "zona": "Sur_Residencial",
+      "2005 o posterior": 0.02056733127869677,
+      "Antes de 2005": 0.020280027626043824,
+      "subestaciones_modernas": 29,
+      "subestaciones_pre_2005": 12
+    }
+  ],
+  "c3_subestaciones": {
+    "pre_2005": 61,
+    "modernas": 139
+  },
+  "c2_direccion": [
+    {
+      "variable": "voltaje_v",
+      "auc_univariada": 0.5210981569817639,
+      "coef_estandarizado": 0.13055827248629143,
+      "peso_relativo": 0.043361359951791294
+    },
+    {
+      "variable": "corriente_a",
+      "auc_univariada": 0.8807386902097594,
+      "coef_estandarizado": 2.2637385775985823,
+      "peso_relativo": 0.7518388642153242
+    },
+    {
+      "variable": "factor_potencia",
+      "auc_univariada": 0.5479650972815353,
+      "coef_estandarizado": 0.29713381824761625,
+      "peso_relativo": 0.09868487229131995
+    },
+    {
+      "variable": "temperatura_c",
+      "auc_univariada": 0.5519904831915429,
+      "coef_estandarizado": 0.31950516558611286,
+      "peso_relativo": 0.10611490354156458
+    }
+  ],
+  "c2_auc_direccion": 0.8885840592714056,
+  "c2_corr_max_entre_fisicas": 0.002424618300254291
+}

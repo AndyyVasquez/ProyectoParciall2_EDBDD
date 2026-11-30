@@ -1,0 +1,83 @@
+{
+  "subestaciones": {
+    "tabla": "subestaciones",
+    "filas_originales": 200,
+    "duplicados_eliminados": 0,
+    "filas_finales": 200,
+    "nulos_originales": {},
+    "valores_fuera_de_rango_a_nulo": {},
+    "categorias_corregidas": {}
+  },
+  "telemetria_clima": {
+    "tabla": "telemetria_clima",
+    "filas_originales": 808000,
+    "duplicados_eliminados": 8000,
+    "filas_finales": 800000,
+    "nulos_originales": {
+      "zona": 48478,
+      "temperatura_c": 47854,
+      "humedad_pct": 47807
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "temperatura_c": 11962,
+      "humedad_pct": 11937
+    },
+    "categorias_corregidas": {
+      "zona": 37442
+    }
+  },
+  "lecturas_medidores": {
+    "tabla": "lecturas_medidores",
+    "filas_originales": 4590000,
+    "duplicados_eliminados": 90000,
+    "filas_finales": 4500000,
+    "nulos_originales": {
+      "zona": 274828,
+      "voltaje_v": 271400,
+      "corriente_a": 270645,
+      "factor_potencia": 270558
+    },
+    "valores_fuera_de_rango_a_nulo": {
+      "voltaje_v": 67823,
+      "corriente_a": 67712,
+      "factor_potencia": 67591
+    },
+    "categorias_corregidas": {
+      "zona": 211966,
+      "voltaje_v (texto con unidad 'V')": 84646
+    }
+  },
+  "integrado": {
+    "filas": 4500000,
+    "columnas": [
+      "lectura_id",
+      "substation_id",
+      "hora_idx",
+      "voltaje_v",
+      "corriente_a",
+      "factor_potencia",
+      "consumo_kwh",
+      "zona",
+      "capacidad_mw",
+      "anio_instalacion",
+      "antiguedad_anios",
+      "pre_2005",
+      "temperatura_c",
+      "humedad_pct",
+      "velocidad_viento",
+      "hora_dia",
+      "dia_semana",
+      "mes",
+      "zona_industrial",
+      "potencia_aparente_kva",
+      "estado_carga"
+    ],
+    "definicion_objetivo": "0 = Carga nominal (< 150 kWh), 1 = Carga elevada (150-200 kWh), 2 = Sobrecarga crítica (>= 200 kWh)",
+    "distribucion_clases": {
+      "0": 3271828,
+      "1": 1004508,
+      "2": 223664
+    },
+    "lecturas_sin_clima": 22557
+  }
+}
