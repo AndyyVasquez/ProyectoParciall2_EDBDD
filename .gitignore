@@ -1,0 +1,13 @@
+# Bases de datos originales (superan el límite de 100 MB de GitHub)
+*.db
+data/
+# Datos limpios generados por el ETL (se regeneran con python main.py etl)
+data_limpia/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# Logs locales
+resultados/log_*.txt
