@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Proyecto Parcial 2 · Extracción de Conocimiento en Bases de Datos
 
 **Docente:** M.C.C. Emmanuel Martinez Hernandez
@@ -168,3 +169,6 @@ Las respuestas numéricas completas, con sus figuras y tablas numeradas, están 
 - Semilla global `42` (`src/config.py`) para muestreo, particiones y modelos.
 - Todos los números del informe se leen de `resultados/metricas/*.json`; regenerar el PDF no requiere reentrenar.
 - Librerías: pandas, pyarrow, numpy, scipy, scikit-learn, xgboost, matplotlib, reportlab.
+=======
+# ProyectoParciall2_EDBDD
+>>>>>>> ab11b5423e516daaa1135b643a850fcc4c16dd3b
